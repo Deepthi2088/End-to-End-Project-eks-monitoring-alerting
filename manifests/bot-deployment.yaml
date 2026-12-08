@@ -1,0 +1,35 @@
+# Chatbot Deployment + Service (adapted from https://github.com/Mallik-24/bot)
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: bot
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: bot
+  template:
+    metadata:
+      labels:
+        app: bot
+    spec:
+      containers:
+        - name: bot-app
+          image: mallik2001/bot:tag   # replace with your own image/tag if you build one
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: bot-service
+spec:
+  type: LoadBalancer
+  selector:
+    app: bot
+  ports:
+    - protocol: TCP
+      port: 8080
+      targetPort: 80
+      nodePort: 32080
