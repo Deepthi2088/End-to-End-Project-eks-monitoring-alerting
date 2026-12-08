@@ -1,0 +1,12 @@
+# Secrets - never commit these
+alert-values.yaml
+*.pem
+*.key
+.env
+kubeconfig
+.kube/
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
