@@ -2,7 +2,7 @@
 
 Deploy a chatbot web app on **Amazon EKS** and monitor it with **Prometheus**, **Grafana** and **Alertmanager** (installed with Helm). Alerts are routed to **Slack**.
 
-![Architecture]<img width="2100" height="1410" alt="architecture" src="https://github.com/user-attachments/assets/0eeec5b4-0daf-4686-92e4-0d6a8ede07c3" />
+<h2>Architecture</h2><img width="2100" height="1410" alt="architecture" src="https://github.com/user-attachments/assets/0eeec5b4-0daf-4686-92e4-0d6a8ede07c3" />
 
 
 ## What this project does
