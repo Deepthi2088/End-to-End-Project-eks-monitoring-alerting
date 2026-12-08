@@ -232,6 +232,4 @@ Then terminate the EC2 management host, delete the `eksroleec2` role and revoke 
 - Never commit `alert-values.yaml`, `.pem` keys or webhook URLs. If a webhook URL is exposed, revoke it in Slack and create a new one.
 - Do not leave Prometheus, Grafana or Kibana open to the internet in a real environment. Use authentication, an Ingress, or restrict the security groups to your IP.
 
-## Acknowledgements
 
-The sample chatbot comes from [Mallik-24/bot](https://github.com/Mallik-24/bot), based on the #10weeksofcloudops challenge by Piyush Sachdeva. The Prometheus, Grafana, Alertmanager and Slack alerting setup and the EFK logging stack in this repository were configured separately on top of it.
